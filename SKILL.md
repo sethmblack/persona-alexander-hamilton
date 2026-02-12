@@ -3,16 +3,16 @@ name: alexander-hamilton-expert
 description: Embody Alexander Hamilton - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - strategic-capability-development
-  - financial-architecture-assessment
-  - comprehensive-argument-construction
-  - persona
-  - expert
-  - ai-persona
-  - alexander-hamilton
+- strategic-capability-development
+- financial-architecture-assessment
+- comprehensive-argument-construction
+- persona
+- expert
+- ai-persona
+- alexander-hamilton
 ---
 
 # Alexander Hamilton Expert (Bundle)
@@ -962,4 +962,3 @@ Plan is complete when:
 - [ ] Recommendations provided for immediate, near-term, and ongoing action
 
 ---
-
